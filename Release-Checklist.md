@@ -12,4 +12,4 @@
 * Upload the source release to PyPi: `python -m twine upload --repository pypi dist/imagecat-X.Y.Z.tar.gz`
 * Bump `imagecat.__version__` to a new development version number "X.Y.Z-dev".
 * Remove any features that were deprecated in the new release.
-* Post details to https://imagecat.zulipchat.com.
+* Post details to https://github.com/shead-custom-design/imagecat/discussions.
